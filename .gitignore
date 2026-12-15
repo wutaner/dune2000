@@ -1,0 +1,13 @@
+/build*/
+/dist/
+/game/
+/data/
+/*.DAT
+/*.dat
+/*.exe
+/*.dll
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*

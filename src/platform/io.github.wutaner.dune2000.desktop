@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Dune 2000
+Comment=Run the unofficial engine with your original game data
+Exec=dune2000
+Icon=io.github.wutaner.dune2000
+Terminal=false
+Categories=Game;StrategyGame;
