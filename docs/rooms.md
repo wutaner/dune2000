@@ -8,10 +8,10 @@ One person runs `d2k-relay`. Everyone else needs only the game client. The serve
 
 | Host | Archive |
 | --- | --- |
-| Windows x64 | `d2k-relay-Windows-x64.zip` |
-| macOS 13+ on Apple Silicon | `d2k-relay-macOS-arm64.zip` |
-| Linux x86-64 | `d2k-relay-Linux-x86_64.tar.gz` |
-| Linux ARM64 | `d2k-relay-Linux-aarch64.tar.gz` |
+| Windows x64 | [d2k-relay-Windows-x64.zip](https://github.com/wutaner/dune2000/releases/latest/download/d2k-relay-Windows-x64.zip) |
+| macOS 13+ on Apple Silicon | [d2k-relay-macOS-arm64.zip](https://github.com/wutaner/dune2000/releases/latest/download/d2k-relay-macOS-arm64.zip) |
+| Linux x86-64 | [d2k-relay-Linux-x86_64.tar.gz](https://github.com/wutaner/dune2000/releases/latest/download/d2k-relay-Linux-x86_64.tar.gz) |
+| Linux ARM64 | [d2k-relay-Linux-aarch64.tar.gz](https://github.com/wutaner/dune2000/releases/latest/download/d2k-relay-Linux-aarch64.tar.gz) |
 
 Extract the [server archive](https://github.com/wutaner/dune2000/releases) and open a terminal in that directory.
 
