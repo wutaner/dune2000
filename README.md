@@ -19,7 +19,7 @@ Bring your own Dune 2000 installation. **Gruntmods Edition 1.6.7** is the refere
 | Platform | Download | First launch |
 | --- | --- | --- |
 | Windows x64 | [Dune2000-Windows-x64.zip](https://github.com/wutaner/dune2000/releases/latest/download/Dune2000-Windows-x64.zip) | Back up your original executable and follow the replacement steps below. |
-| macOS 13+ on Apple Silicon | [Dune2000-macOS-arm64.zip](https://github.com/wutaner/dune2000/releases/latest/download/Dune2000-macOS-arm64.zip) | Extract **Dune 2000 Engine.app** and open it. Choose your game folder if prompted. |
+| macOS 13+ on Apple Silicon | [Dune2000-macOS-arm64.zip](https://github.com/wutaner/dune2000/releases/latest/download/Dune2000-macOS-arm64.zip) | Extract **Dune2000.app** and open it. Choose your game folder if prompted. |
 | Linux x86-64 | [Dune2000-Linux-x86_64.tar.gz](https://github.com/wutaner/dune2000/releases/latest/download/Dune2000-Linux-x86_64.tar.gz) | Install the SDL3 runtime, extract the archive and run `./dune2000`. On Debian 13, install `libsdl3-0`. |
 
 [All releases](https://github.com/wutaner/dune2000/releases) · [SHA-256 checksums](https://github.com/wutaner/dune2000/releases/latest/download/SHA256SUMS) · [Room server downloads](docs/rooms.md)
