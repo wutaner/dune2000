@@ -1,4 +1,4 @@
-<img src="src/platform/dune2000.png" align="right" width="80" height="80" alt="The red eye of Modern AI">
+<img src="src/platform/dune2000.png" align="right" width="80" height="80" alt="Dune 2000 Engine red eye icon">
 
 # Dune 2000 Engine
 

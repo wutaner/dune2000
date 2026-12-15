@@ -1,6 +1,6 @@
 #include "platform/video.h"
 #ifdef __linux__
-#include "platform/modern_eye.h"
+#include "platform/app_icon.h"
 #endif
 
 #include <SDL3/SDL.h>
@@ -775,20 +775,10 @@ bool VideoSDL3::init(const std::string& title, int fb_width, int fb_height, int 
 
 #ifdef __linux__
     // X11 uses the window icon. Wayland matches the application ID to the installed desktop file.
-    if (SDL_Surface* eye = SDL_CreateSurface(20, 20, SDL_PIXELFORMAT_ARGB8888)) {
-        auto channel = [](int v) { return static_cast<Uint8>(((v & 31) << 3) | ((v & 31) >> 2)); };
-        for (int y = 0; y < 18; ++y) {
-            auto* row = reinterpret_cast<Uint32*>(static_cast<Uint8*>(eye->pixels) + (y + 1) * eye->pitch);
-            for (int x = 0; x < 20; ++x) {
-                const auto c = kModernEyeOn[20 * y + x];
-                row[x] = SDL_MapSurfaceRGB(eye, channel(c >> 10), channel(c >> 5), channel(c));
-            }
-        }
-        if (SDL_Surface* icon = SDL_ScaleSurface(eye, 100, 100, SDL_SCALEMODE_NEAREST)) {
-            SDL_SetWindowIcon(impl_->window, icon);
-            SDL_DestroySurface(icon);
-        }
-        SDL_DestroySurface(eye);
+    if (SDL_Surface* icon = SDL_CreateSurfaceFrom(kAppIconSize, kAppIconSize, SDL_PIXELFORMAT_RGB24,
+                                                  kAppIconRGB, kAppIconSize * 3)) {
+        SDL_SetWindowIcon(impl_->window, icon);
+        SDL_DestroySurface(icon);
     }
 #endif
     impl_->renderer = SDL_CreateRenderer(impl_->window, nullptr);
